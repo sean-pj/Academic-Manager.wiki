@@ -1,22 +1,22 @@
-# File structure
+## File structure
 
-## /src
+### /src
 
 * academic_manager: Django backend
 * classroom-app: React + Vite frontend
 
-## /requirements.txt
+### /requirements.txt
 
 List of python packages required for Django
 
-# Packages
+## Packages
 
-## Frontend
+### Frontend
 
 * Framework: React
 * Build Tool: Vite 
 
-## Backend
+### Backend
 
 * Web Framework: Django
 * Django REST API 
