@@ -1,5 +1,9 @@
 ## File structure
 
+### /planning_documents
+
+Vision statement, user stories, big stories, etc.
+
 ### /src
 
 * academic_manager: Django backend
@@ -8,6 +12,10 @@
 ### /requirements.txt
 
 List of python packages required for Django
+
+### FORMARKING.md
+
+Explanation of how to get the SQLite DB setup using a script.
 
 ## Packages
 
@@ -23,3 +31,9 @@ List of python packages required for Django
 * Web Framework: Django
 * Django REST API
 * Database: SQLite
+
+## Changelog
+
+* Revamped frontend UI
+* Update Django DB with relationships
+* Setup Django REST API with frontend
